@@ -1,10 +1,10 @@
 {
-  "serverName": "Drift Development",
-  "serverIp": "play.example.com",
+  "serverName": "LungeMC",
+  "serverIp": "play.lungemc.fun",
   "bedrockPort": 19132,
   "bedrockPlayersCanJoin": true,
-  "discordLink": "https://discord.gg/S763GafZPR",
+  "discordLink": "https://discord.gg/qv6BPNKpV",
   "logoPath": "",
-  "defaultColour": "blue",
+  "defaultColour": "orange",
   "_defaultColourHelp": "Choose red, blue, yellow, purple, white, pink, or orange."
 }
